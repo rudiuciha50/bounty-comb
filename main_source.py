@@ -21,16 +21,16 @@ CHAR_CAP = 199
 # The product is sold to a man who cannot use it, on the basis of a need he has
 # that is not the one the product serves. The reason is the whole joke and it
 # arrives last, where a real pitch would put the clincher.
-PRODUCT = "Genuine horsehair comb, 40 teeth,"
-PRICE = "$22,"
-BUYER = "for the man who has been bald since he was twenty"
-REASON = "and the hair it remembers better than you do."
+PRODUCT = "Horsehair comb, 40 teeth, $22,"
+BUYER = "for the man bald since twenty:"
+REASON = "it keeps the hair it remembers better than he does."
 
-PARTS = (PRODUCT, PRICE, BUYER, REASON)
+
+PARTS = (PRODUCT, BUYER, REASON)
 
 
 def compose() -> str:
-    """Object, price, buyer, then the reason that closes it."""
+    """Object with its price, the buyer, then the reason that closes it."""
     return " ".join(p for p in PARTS if p).strip()
 
 
